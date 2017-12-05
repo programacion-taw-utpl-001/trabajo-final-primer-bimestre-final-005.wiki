@@ -25,25 +25,67 @@ Bokeh es una biblioteca de visualización interactiva de Python que se dirige a 
 
 ## **_Propuesta de Visualizacion_**
 
-Porcentaje de dias ocupados en cama vs dias totales disponibles
+### Total de camas disponibles en el pais vs camas disponibles en la provincia y canton Loja
 
-![#Porcentaje de dias ocupados en cama vs dias totales disponibles](https://scontent.fatf1-1.fna.fbcdn.net/v/t35.0-12/24740121_1744218202295617_625869667_o.png?oh=f3893808ab21d09c06099892c85003ac&oe=5A28B422)
+![#Total de camas disponibles en el pais vs camas disponibles en la provincia y canton Loja](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24740831_1510994818937651_1204198134_n.png?oh=57164b82dd9d45f0632014febfd1589b&oe=5A28BB73)
 
-Grafica del porcentaje de camas disponibles en el pais vs las camas disponibles en la provincia de Loja
+#### Gradica Nro. 1 
 
-![ing2](https://scontent.fatf1-1.fna.fbcdn.net/v/t34.0-12/24829248_1744218205628950_1933852155_n.png?oh=a68a52cefca2279fe4f36d2d50b5c1e4&oe=5A290998)
+### En la siguiente grafica visualizamos los resultados de:
+* El color verde indica el total de camas disponibles en todo el Pais.
+* El color rosado indica el total de camas disponibles en la provincia de Loja.
+* El color naranja indica el total de camas disponibles en el canton Loja.
 
-Grafica del porcentaje de camas ocupadas en el pais vs las camas ocupadas en la provincia de Loja
+ ### Dias totales ocupados vs dias disponibles de camas en el canton Loja
 
-![camas ocupadas](https://scontent.fatf1-1.fna.fbcdn.net/v/t34.0-12/24581432_1744218212295616_797961095_n.png?oh=b2af80e7275e23e06c763c0d7c96c5e7&oe=5A28B770)
+![Dias totales ocupados vs dias disponibles de camas en el canton Loja](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24726835_1744502032267234_231594243_n.png?oh=9e15eb4eeab2a91946a72e24eecb429b&oe=5A29C8A1)
+
+#### Grafica Nro.2
+
+### En la grafica numero 2 visualizamos los dias totales y ocupados de las camas en el canton de Loja
+* El color verde indica los dias disponibles de las camas en el canton Loja
+* El color morado indica los dias ocupados de las camas en el canton Loja
+
+### Grafica de las camas individuales por Area
+
+![Grafica de las camas individuales por Area](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24819230_1744512582266179_334851526_o.png?oh=d1e77022e971a58fa9f63e0b0e7f3e02&oe=5A28D653)
+
+#### Grafica Nro. 3
+
+### En la grafica Nro. 3 visualizamos las camas disponibles individuales para cada Area del canton Loja
+* El color negro indica las camas disponibles dentro del area de Medicina.
+* El color azul indica las camas disponibles dentro del area de Cirugia.
+* El color morado obscuro indica las camas disponibles dentro del area de Ginecologia.
+* El color morado claro indica las camas disponibles dentro del area de Pediatria.
+* El color lila indica las camas disponibles dentro del area de Cardiologia.
+* El color fucsia indica las camas disponibles dentro del area de Neumologia.
+* El color rojo indica las camas disponibles dentro del area de Traumatologia.
+* El color naranja indica las camas disponibles dentro del area de Infectologia.
+* El color tomate indica las camas disponibles dentro del area de Oftalmologia.
+* El color naranja claro indica las camas disponibles dentro del area de Urologia.
+* El color amarillo oscuro indica las camas disponibles dentro del area de Gastroenterologia.
+* El color amarillo indica las camas disponibles dentro del area de Otros Servicios.
+* El color amarillo claro indica las camas disponibles dentro del Servicios Indiferenciados.
+
+### Porcentaje de personas fallecidas en menos de 48H, en 48H y mas
+![Porcentaje de personas fallecidas con respecto a menos de 48H, en 48 h y mas](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24740541_1510992725604527_697418939_n.png?oh=030e3b7f9fbd49d96d24ef7c6a30fb6b&oe=5A28B224)
+
+#### Grafica Nro. 4
+
+#### En la grafica Nro. 4 visualizamos los porcentajes de personas fallecidos en menos de 48h, en 48h y mas.
+* El color azul indica las personas fallecidas en un tiempo mayor a 48 horas y dentro de la misma.
+* El color rojo indica las personas fallecidas en un tiempo menor a 48 horas.
+
 
 ​
 ## **_Bibliografia_**
+
 * http://www.ecuadorencifras.gob.ec/camas-y-egresos-hospitalarios/#
 * https://bokeh.pydata.org/en/latest/
 * http://jupyter.org/
 * http://pandas.pydata.org/
 * https://en.wikipedia.org/wiki/Pandas_(software)
-
+* https://matplotlib.org/
+* https://matplotlib.org/api/pyplot_summary.html
 
 ​
