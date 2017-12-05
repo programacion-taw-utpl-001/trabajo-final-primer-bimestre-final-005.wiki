@@ -23,6 +23,13 @@ Pandas es una biblioteca de código abierto con licencia de BSD que proporciona 
 
 Bokeh es una biblioteca de visualización interactiva de Python que se dirige a navegadores web modernos para su presentación. Su objetivo es proporcionar una construcción elegante y concisa de gráficos novedosos al estilo de D3.js y ampliar esta capacidad con interactividad de alto rendimiento en conjuntos de datos de gran tamaño o de transmisión. Bokeh puede ayudar a cualquiera que desee crear trazados interactivos, cuadros de mando y aplicaciones de datos de manera rápida y fácil.
 
+# Libreria adicional implementada 
+
+### Matplotlib
+
+Matplotlib es una biblioteca de trazado 2D de Python que produce figuras de calidad de publicación en una variedad de formatos impresos y entornos interactivos en todas las plataformas. Matplotlib se puede utilizar en scripts Python, el shell Python e IPython, el bloc de notas jupyter, servidores de aplicaciones web y cuatro toolkits de interfaz gráfica de usuario.
+
+
 ## **_Propuesta de Visualizacion_**
 
 ### Total de camas disponibles en el pais vs camas disponibles en la provincia y canton Loja
